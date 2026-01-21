@@ -1,6 +1,6 @@
-# 👋 Hey, I'm D — Developer, Analyst & Cybersecurity Enthusiast
+# 👋 Hey, I'm David — Developer, Analyst & Cybersecurity Enthusiast
 
-I’m a software developer with a background as a **U.S. Army Intelligence Analyst & Sergeant**, where I built strong skills in **OSINT, threat analysis, and structured problem‑solving**.  
+I’m an aspiring software developer with a background as a **U.S. Army Intelligence Analyst & Sergeant**, where I built strong skills in **OSINT, threat analysis, and structured problem‑solving**.  
 Today, I combine that experience with a passion for **cybersecurity, systems programming, and game development**.
 
 I’m currently studying at **42 Heilbronn**, building low‑level projects in C and C++, mastering algorithms, memory management, and system‑level design.
@@ -46,12 +46,6 @@ I’m currently studying at **42 Heilbronn**, building low‑level projects in C
   <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
 </p>
 
-### Cybersecurity & Networking
-<p>
-  <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wireshark/wireshark-original.svg" />
-  <img height="32" src="https://www.svgrepo.com/show/353912/hack-the-box.svg" />
-</p>
-
 ### Development Tools
 <p>
   <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
@@ -62,28 +56,14 @@ I’m currently studying at **42 Heilbronn**, building low‑level projects in C
 
 ---
 
-## 📚 42 Projects Completed
-
-| Project | Description |
-|--------|-------------|
-| **ft_printf** | Custom implementation of `printf` |
-| **get_next_line** | Efficient line‑by‑line file reader |
-| **push_swap** | Stack‑based sorting algorithm (radix sort) |
-| **minitalk** | Signal‑based client/server communication |
-| **fract-ol** | Mandelbrot & Julia fractal renderer |
-| **philosophers** | Multithreaded simulation with mutexes |
-| **minishell** | Custom shell with pipes, redirects, env vars |
-| **C++ Modules 00–04** | OOP, polymorphism, inheritance, abstract classes |
-
----
-
 ## 🚀 Current Focus
-- Expanding my **Unreal Engine 5** template  
+- Expanding my **Unreal Engine 5** starter template
+- Developing my own **REDACTED//Secret Project** video game 
 - Improving my **binary exploitation** and **reverse engineering** skills  
-- Advancing through the next 42 Heilbronn Curriculum  
-- Preparing for more hackathons & CTFs  
+- Graduating the 42 Heilbronn Core Curriculum  
+- Preparing for more hackathons & CTFs!
 
 ---
 
 ## 📫 Connect
-If you want to collaborate on cybersecurity tools, C/C++ systems projects, or Unreal Engine development, feel free to reach out!
+If you want to collaborate on Unreal Engine development, Hackathons, or CTF events, feel free to reach out via linkedin! @https://www.linkedin.com/in/biermandavid/
