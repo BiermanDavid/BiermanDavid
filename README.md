@@ -1,4 +1,4 @@
-# 👋 Hey, I'm David — Developer, Analyst & Cybersecurity Enthusiast
+# 👋 Hey there! I'm David Bierman, C++ Developer, Analyst & Cybersecurity Enthusiast
 
 I’m an aspiring software developer with a background as a **U.S. Army Intelligence Analyst & Sergeant**, where I built strong skills in **OSINT, threat analysis, and structured problem‑solving**.  
 Today, I combine that experience with a passion for **cybersecurity, systems programming, and game development**.
