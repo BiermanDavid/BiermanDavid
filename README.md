@@ -32,7 +32,7 @@ I’m currently studying at **42 Heilbronn**, building low‑level projects in C
 
 ### 🏆 Hackathon Achievements
 - **HackXplore 2025** — *2nd Place*  
-- **HCKBAY 2025** — *Best Technical Implementation*  
+- **HACKBAY 2025** — *Best Technical Implementation*  
 
 ---
 
